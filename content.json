@@ -23,84 +23,84 @@
    "cat": "diary",
    "name": "다이어리 표지",
    "spec": "유색 PVC · 금박",
-   "img": "",
+   "img": "images/works/w01.jpg",
    "color": "c-navy"
   },
   {
    "cat": "diary",
    "name": "수첩 커버",
    "spec": "레자 · 형압",
-   "img": "",
+   "img": "images/works/w02.jpg",
    "color": "c-brown"
   },
   {
    "cat": "binder",
    "name": "링바인더",
    "spec": "합지+PVC · 실크 인쇄",
-   "img": "",
+   "img": "images/works/w03.jpg",
    "color": "c-black"
   },
   {
    "cat": "clear",
    "name": "책 커버",
    "spec": "투명 PVC",
-   "img": "",
+   "img": "images/works/w04.jpg",
    "color": "c-clear"
   },
   {
    "cat": "case",
    "name": "여권 케이스",
    "spec": "반투명 PVC",
-   "img": "",
+   "img": "images/works/w05.jpg",
    "color": "c-grey"
   },
   {
    "cat": "etc",
    "name": "상장 케이스",
    "spec": "레자 · 금박",
-   "img": "",
+   "img": "images/works/w06.jpg",
    "color": "c-wine"
   },
   {
    "cat": "etc",
    "name": "메뉴판",
    "spec": "유색 PVC",
-   "img": "",
+   "img": "images/works/w07.jpg",
    "color": "c-green"
   },
   {
    "cat": "binder",
    "name": "결재판",
    "spec": "합지+PVC",
-   "img": "",
+   "img": "images/works/w08.jpg",
    "color": "c-navy"
   },
   {
    "cat": "case",
    "name": "통장 케이스",
    "spec": "투명 PVC",
-   "img": "",
+   "img": "images/works/w09.jpg",
    "color": "c-clear"
   },
   {
    "cat": "etc",
    "name": "앨범 표지",
    "spec": "쿠션 표지",
-   "img": "",
+   "img": "images/works/w10.jpg",
    "color": "c-ochre"
   },
   {
    "cat": "case",
    "name": "명찰 케이스",
    "spec": "투명 PVC",
-   "img": "",
+   "img": "images/works/w11.jpg",
    "color": "c-clear"
   },
   {
    "cat": "etc",
    "name": "포켓 가공",
    "spec": "투명 PVC",
-   "img": "",
+   "img": "images/works/w12.jpg",
    "color": "c-grey"
   }
  ]
