@@ -1105,8 +1105,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 .item p{color:var(--mute);margin-top:6px;font-size:.98rem}
 .item .kw{margin-top:10px;font-size:.9rem;color:var(--ink)}
 .chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.chips{list-style:none}
 .chips li{font-weight:700;font-size:.95rem}
 .chips i{display:block;aspect-ratio:1;background:var(--c);margin-bottom:10px}
+.chips .mat-ph{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;background:#e9e6df;margin-bottom:12px}
+.chips .mat-ph img{transition:transform .5s ease}
+.chips li:hover .mat-ph img{transform:scale(1.03)}
+.chips b{display:block;font-weight:700}
 .chips .c-clear i{box-shadow:inset 0 0 0 1px #9f9c94}
 .chips .c-clear{box-shadow:none}
 .after-note{margin-top:22px;color:var(--mute)}
@@ -1276,10 +1281,12 @@ html.cwait [data-t], html.cwait [data-img], html.cwait #works-gallery{visibility
 @media (prefers-reduced-motion:reduce){.banner-in > *{animation:none}}
 
 /* 후가공 예시 사진 */
-.finish{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px) clamp(16px,2.4vw,28px)}
-.finish .fin-ph{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:var(--r,6px);background:#e9e6df}
+.finish{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 14px}
+.finish .fin-ph{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;background:#e9e6df}
 .finish .fin-ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .finish li:hover .fin-ph img{transform:scale(1.03)}
-.finish h3{margin-top:14px;font:700 1.05rem/1.4 var(--head)}
-.finish p{margin-top:4px;color:var(--mute);font-size:.95rem}
+.finish h3{margin-top:12px;font:700 .95rem/1.4 var(--head)}
+.finish p{margin-top:4px;color:var(--mute);font-size:.88rem;line-height:1.55}
+@media (max-width:760px){.finish{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.chips .mat-ph img{transition:none}}
 @media (prefers-reduced-motion:reduce){.finish .fin-ph img{transition:none}}

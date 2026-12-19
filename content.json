@@ -11,7 +11,12 @@
   "fin1": "images/products/finish-foil.jpg",
   "fin2": "images/products/finish-emboss.jpg",
   "fin3": "images/products/finish-silk.jpg",
-  "fin4": "images/products/finish-pocket.jpg"
+  "fin4": "images/products/finish-pocket.jpg",
+  "mat1": "images/products/mat-clear.jpg",
+  "mat2": "images/products/mat-frost.jpg",
+  "mat3": "images/products/mat-navy.jpg",
+  "mat4": "images/products/mat-leatherette.jpg",
+  "mat5": "images/products/mat-pu.jpg"
  },
  "works": [
   {
