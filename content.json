@@ -1,7 +1,14 @@
 {
  "version": 1,
  "texts": {},
- "images": {},
+ "images": {
+  "item1": "images/products/diary-cover.jpg",
+  "item2": "images/products/binder-cover.jpg",
+  "item3": "images/products/clear-cover.jpg",
+  "item4": "images/products/case-holder.jpg",
+  "item5": "images/products/certificate-menu-case.jpg",
+  "item6": "images/products/custom-sample.jpg"
+ },
  "works": [
   {
    "cat": "diary",

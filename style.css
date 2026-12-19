@@ -378,3 +378,4 @@ html.cwait [data-t], html.cwait [data-img], html.cwait #works-gallery{visibility
 .item .more a{color:var(--accent-dark);text-underline-offset:4px}
 .intent-detail{font-size:1.08rem;margin-bottom:24px;max-width:44em}
 .flow-note a{color:var(--ink);text-underline-offset:4px}
+.intent-photo{display:block;width:min(100%,360px);height:auto;margin-bottom:24px;background:var(--fpo)}
