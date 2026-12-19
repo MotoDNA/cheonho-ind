@@ -958,11 +958,11 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* ── 홈 첫 화면: 큰 글자 + 표지 견본 여섯 장 ── */
 /* 메인 배너: 건물 사진 위에 글 */
 .banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(560px,82vh,780px);overflow:hidden;color:#fff;background:#25323b}
-.banner-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.25);transform-origin:0 58%}
-.banner-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,16,20,.78) 0%,rgba(12,16,20,.6) 38%,rgba(12,16,20,.15) 70%,rgba(12,16,20,0) 100%),linear-gradient(0deg,rgba(12,16,20,.35),rgba(12,16,20,0) 40%)}
+.banner-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.22);transform-origin:0 58%}
+.banner-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,16,20,.72) 0%,rgba(12,16,20,.5) 40%,rgba(12,16,20,.08) 68%,rgba(12,16,20,0) 100%),linear-gradient(0deg,rgba(12,16,20,.35),rgba(12,16,20,0) 40%)}
 .banner-in{padding:clamp(56px,8vw,96px) 0}
 .banner-kicker{font-size:.95rem;font-weight:700;letter-spacing:.01em;opacity:.92}
-.banner h1{text-wrap:balance;font:800 clamp(2.3rem,5.4vw,4.3rem)/1.18 var(--head);letter-spacing:-.03em;margin:18px 0 22px;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.banner h1{text-wrap:balance;font:400 clamp(2.6rem,5.4vw,4.8rem)/1.2 var(--brush);letter-spacing:-.01em;margin:18px 0 22px;text-shadow:0 2px 18px rgba(0,0,0,.25)}
 .banner .lead{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.7;max-width:30em;opacity:.95}
 .banner .hero-actions{margin-top:30px}
 .banner .hero-note{color:rgba(255,255,255,.82)}
@@ -1209,7 +1209,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   .banner-img{height:340px;object-position:49% 50%;transform:none}
   .banner-shade{background:linear-gradient(180deg,rgba(22,28,33,0) 0px,rgba(22,28,33,.1) 200px,rgba(22,28,33,.85) 320px,#161c21 340px)}
   .banner-in{padding:290px 0 36px}
-  .banner h1{font-size:2rem;line-height:1.25}
+  .banner h1{font-size:2.35rem;line-height:1.25}
   .brand-logo{height:38px}
   .flow{font-size:1.15rem}
   .covers{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 12px}
@@ -1270,35 +1270,7 @@ html.cwait [data-t], html.cwait [data-img], html.cwait #works-gallery{visibility
 .intent-detail{font-size:1.08rem;margin-bottom:24px;max-width:44em}
 .flow-note a{color:var(--ink);text-underline-offset:4px}
 .intent-photo{display:block;width:min(100%,360px);height:auto;margin-bottom:24px;background:var(--fpo)}
-
-/* ── 홈 첫 화면 (2026-12 3차): 왼쪽 종이색 글 + 오른쪽 공장 사진, 제목은 궁서체 느낌 ── */
-.hero2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:calc(100svh - 69px);background:#f3efe6;border-bottom:1px solid var(--ink)}
-.hero2-text{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,96px) clamp(24px,5vw,72px) clamp(48px,7vw,96px) max(24px,calc((100vw - var(--wrap))/2))}
-.hero2-kicker{font-size:.95rem;font-weight:700;color:var(--mute)}
-.hero2-kicker::before{content:"";display:inline-block;vertical-align:middle;width:28px;height:2px;margin-right:12px;background:var(--accent)}
-.hero2 h1{font:400 clamp(2.7rem,4.6vw,4.6rem)/1.2 var(--brush);letter-spacing:-.01em;color:#121212;margin:22px 0 26px;word-break:keep-all}
-.hero2 h1{white-space:nowrap}
-.hero2 h1 em{font-style:normal;color:var(--accent)}
-.hero2 .lead{font-size:clamp(1.05rem,1.35vw,1.2rem);line-height:1.8;color:#3d3b37;max-width:27em}
-.hero2-facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:26px 0 0;padding:16px 0 0;border-top:1px solid var(--hair);font-size:.95rem;color:var(--mute)}
-.hero2-facts b{color:var(--ink);font-weight:800;margin-right:6px}
-.hero2 .hero-actions{margin-top:30px}
-.hero2-photo{position:relative;overflow:hidden;background:#cfd3d4;margin:0}
-.hero2-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.hero2-photo:hover img{transform:scale(1.02)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.hero2-text > *{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-.hero2-text > :nth-child(2){animation-delay:.08s}.hero2-text > :nth-child(3){animation-delay:.16s}.hero2-text > :nth-child(n+4){animation-delay:.24s}
-@media (prefers-reduced-motion:reduce){.hero2-text > *{animation:none}.hero2-photo img{transition:none}}
-@media (max-width:980px){
-  .hero2{grid-template-columns:1fr;min-height:0}
-  .hero2-photo{order:-1;height:clamp(240px,52vw,420px)}
-  .hero2-text{padding:36px 24px 44px}
-}
-@media (max-width:760px){
-  .hero2-text{padding:30px 18px 40px}
-  .hero2 h1{white-space:normal;font-size:2.45rem;line-height:1.22;margin:16px 0 18px}
-  .hero2-facts{gap:4px 16px;font-size:.9rem}
-  .hero2-kicker{font-size:.84rem}
-  .hero2-kicker::before{width:18px;margin-right:8px}
-}
+.banner-in > *{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.banner-in > :nth-child(2){animation-delay:.08s}.banner-in > :nth-child(n+3){animation-delay:.16s}
+@media (prefers-reduced-motion:reduce){.banner-in > *{animation:none}}
